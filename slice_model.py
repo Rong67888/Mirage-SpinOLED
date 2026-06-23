@@ -22,8 +22,8 @@ MODEL    = sys.argv[1] if len(sys.argv) > 1 else "model.stl"
 OUT_DIR  = sys.argv[2] if len(sys.argv) > 2 else "out"
 
 N_SLICES = 24         # 一圈切多少片 (= 固件里的 FRAME_COUNT)
-WIDTH    = 8          # 显示宽度(径向像素) —— 换 0.96" OLED 就改成 128
-HEIGHT   = 8          # 显示高度(沿轴像素) —— 换 0.96" OLED 就改成 64
+WIDTH    = 128          # 显示宽度(径向像素) —— 换 0.96" OLED 就改成 128
+HEIGHT   = 64          # 显示高度(沿轴像素) —— 换 0.96" OLED 就改成 64
 SPAN_DEG = 360        # 旋转覆盖角度(面板中心装在轴上常用 360, 也可 180)
 RADIAL   = "center"   # "center"=面板跨直径(-R..R); "edge"=从轴向外(0..R)
 ROTATE_X = 0          # 若模型是 Y 朝上(很多 .obj/.stl), 设 -90 或 90 转成 Z 朝上
