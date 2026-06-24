@@ -15,7 +15,6 @@
 #define OLED_W    128
 #define OLED_H    64
 // =================================
-
 #define FRAME_MS  60
 
 Adafruit_SSD1306 display(OLED_W, OLED_H, &Wire, -1);
