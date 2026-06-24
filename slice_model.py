@@ -50,7 +50,7 @@ R = float(np.abs(mesh.bounds[:, :2]).max())          # 最大径向范围(x,y)
 zmin, zmax = float(mesh.bounds[0, 2]), float(mesh.bounds[1, 2])
 
 rs = np.linspace(-R, R, WIDTH) if RADIAL == "center" else np.linspace(0, R, WIDTH)
-zs = np.linspace(zmax, zmin, HEIGHT)                 # row 0 = 顶部
+zs = np.linspace(zmin, zmax, HEIGHT)                 # row 0 = 底部(OLED 倒装, 图像上下翻)
 angles = np.deg2rad(np.linspace(0, SPAN_DEG, N_SLICES, endpoint=False))
 
 os.makedirs(OUT_DIR, exist_ok=True)
