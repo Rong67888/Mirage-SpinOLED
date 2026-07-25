@@ -6,6 +6,9 @@
 # VSCode
 .vscode/
 
+# macOS
+.DS_Store
+
 # Python
 __pycache__/
 *.pyc
@@ -19,6 +22,8 @@ __pycache__/
 # 切片输出(所有 out 开头的目录)
 out/
 out_*/
+preview_*/
+*_preview.svg
 
 # 模型文件:排除所有 stl,但保留 monkeyl.stl 作为示例
 *.stl
